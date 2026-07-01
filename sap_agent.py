@@ -29,7 +29,7 @@ async def agent_card():
         "name": "SAP S/4HANA Sales Order Agent",
         "description": "Creates and manages Sales Orders in SAP S/4HANA",
         "version": "1.0.0",
-        "url": "http://localhost:8000/a2a",
+        "url": "https://sap-mock-agent.onrender.com/a2a",
         "skills": [
             {
                 "id": "create_sales_order",
