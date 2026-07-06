@@ -167,7 +167,8 @@ async def receive_task(request: Request):
     }
     
     # Simulate SAP processing
-    sap_order_number = f"SAP-SO-2026-{random.randint(10000, 99999)}"
+    # sap_order_number = f"SAP-SO-2026-{random.randint(10000, 99999)}"
+    sap_order_number = f"SAPORDER-{random.randint(1000, 9999)}-CONFIRMED"
     delivery_date    = (datetime.now() + timedelta(days=14)).strftime("%Y-%m-%d")
     
     print(f"✅ SAP Order Created : {sap_order_number}")
